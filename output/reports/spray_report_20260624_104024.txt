@@ -1,0 +1,30 @@
+============================================================
+  LAPORAN ANALISIS SPRAY NOZZLE INJECTOR DIESEL
+============================================================
+  Tanggal    : 24 June 2026, 10:40:24
+  Input      : data\raw
+  Jumlah frame: 2
+
+  STATUS AKHIR : ⚠️ REPAIR
+  Confidence   : 67.9%
+  Total waktu  : 0.33 detik
+
+  ── RATA-RATA FITUR ──────────────────────────────
+  Cone Angle    : 67.38°  (target ~15°)
+  Symmetry Index: 0.9969  (min: 0.80)
+  Coverage Area : 306081 px²
+  Spray Density : 1.0000
+  Est. Droplets : 52
+  Leakage       : Tidak
+
+  ── MASALAH TERDETEKSI ───────────────────────────
+  • Cone angle jauh dari target: 67.4° (target: 15.0° ±5.0°)
+  • Spray terlalu padat (density: 1.00) — kemungkinan bocor/drip
+
+  ── REKOMENDASI ──────────────────────────────────
+  → Ganti nozzle — deformasi spray angle tidak dapat diperbaiki
+  → Cek tekanan sistem bahan bakar dan kondisi needle valve
+
+============================================================
+  End of Report
+============================================================

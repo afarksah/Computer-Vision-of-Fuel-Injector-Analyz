@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-06-24T10:40:24.386255",
+  "input_path": "data\\raw",
+  "final_label": "REPAIR",
+  "final_confidence": 0.6786,
+  "total_frames": 2,
+  "total_time_s": 0.32900381088256836,
+  "avg_features": {
+    "cone_angle": 67.38,
+    "symmetry_index": 0.9969,
+    "coverage_area": 306081.0,
+    "spray_density": 1.0,
+    "droplet_count": 52,
+    "has_leakage": false,
+    "spray_present": true
+  },
+  "issues": [
+    "Cone angle jauh dari target: 67.4° (target: 15.0° ±5.0°)",
+    "Spray terlalu padat (density: 1.00) — kemungkinan bocor/drip"
+  ],
+  "recommendations": [
+    "Ganti nozzle — deformasi spray angle tidak dapat diperbaiki",
+    "Cek tekanan sistem bahan bakar dan kondisi needle valve"
+  ],
+  "frame_details": [
+    {
+      "frame": 1,
+      "label": "REPAIR",
+      "confidence": 0.6786,
+      "time_ms": 88.23
+    },
+    {
+      "frame": 2,
+      "label": "REPAIR",
+      "confidence": 0.6786,
+      "time_ms": 114.21
+    }
+  ]
+}
