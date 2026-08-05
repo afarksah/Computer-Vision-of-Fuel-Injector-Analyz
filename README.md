@@ -145,7 +145,6 @@ INPUT (video/gambar)
 
 ---
 
-## 📞 Untuk Klien
 
 **Data yang dibutuhkan dari alat uji:**
 1. Video/foto spray dalam 3 kondisi: Normal, Perlu Repair, Ganti Baru
